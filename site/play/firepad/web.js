@@ -1,3 +1,5 @@
+// The page around us can put this app to sleep while nobody sees it, and it never draws more than 60 times a second
+{ const raf = window.requestAnimationFrame.bind(window), q = []; let on = false, n = 0; const run = t => { if (window.asleep) { on = false; return; } if (t - n < 14.5) return raf(run); n = t; on = false; for (const f of q.splice(0)) f(t); }, kick = () => { if (!on && q.length) { on = true; raf(run); } }; let id = 0; window.requestAnimationFrame = f => { const g = t => g.off || f(t); g.id = ++id; q.push(g); kick(); return id; }; window.cancelAnimationFrame = i => { const g = q.find(g => g.id === i); if (g) g.off = true; }; window.asleep = false; window.rest = s => { window.asleep = s; if (!s) kick(); }; }
 // Stands in for the parts of Firepad that need Windows. The screen itself is the real one, unchanged.
 // The invoice window below takes the place of your own program: you can record yourself in it, and Firepad repeats it there.
 window.demo = (() => {

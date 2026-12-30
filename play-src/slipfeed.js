@@ -1,3 +1,5 @@
+// The page around us can put this app to sleep while nobody sees it, and it never draws more than 60 times a second
+{ const raf = window.requestAnimationFrame.bind(window), q = []; let on = false, n = 0; const run = t => { if (window.asleep) { on = false; return; } if (t - n < 14.5) return raf(run); n = t; on = false; for (const f of q.splice(0)) f(t); }, kick = () => { if (!on && q.length) { on = true; raf(run); } }; let id = 0; window.requestAnimationFrame = f => { const g = t => g.off || f(t); g.id = ++id; q.push(g); kick(); return id; }; window.cancelAnimationFrame = i => { const g = q.find(g => g.id === i); if (g) g.off = true; }; window.asleep = false; window.rest = s => { window.asleep = s; if (!s) kick(); }; }
 // Stands in for the parts of Slipfeed that need Windows: the printers and the folder. The screen itself is the real one, unchanged.
 window.demo = (() => {
   const on = {}, tell = (n, d) => (on[n] || []).forEach(f => f(d)), wait = ms => new Promise(r => setTimeout(r, ms)), WHO = [1041, 1040, 1039, 1038, 1037, 1036], MIN = [14, 29, 43, 61, 70, 82], NINE = new Date().setHours(9, 41, 0, 0), Z = 'Zebra ZD421', B = 'Brother HL-L2350DW';
