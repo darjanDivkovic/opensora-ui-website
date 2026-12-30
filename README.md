@@ -7,3 +7,4 @@ The CloudsForge studio website. Plain HTML, CSS and JavaScript, no build step: `
 - A push to `master` puts the site online.
 - `node pages.cjs` writes the pages under `site/tools/` and `site/for/` and the sitemap, with the top and bottom of the front page. Run it after changing those.
 - `site/files/pdf/` holds pdf-lib and pdf.js for the two PDF tools, with their licences.
+- `node films/loops.mjs <hero|edit|fire>` draws the silent moving backgrounds of the front page from the Firepad film.

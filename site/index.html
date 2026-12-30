@@ -13,117 +13,105 @@
 <a class="skip" href="#apps">Skip to the apps</a>
 <header id="bar">
   <a class="home" href="/"><svg viewBox="0 0 500 500" aria-hidden="true"><path class="one" d="M357 130L272 48Q252 32 232 48L54 226Q34 250 48 272L179 403L223 359L130 266Q120 253 130 241L243 128Q252 119 262 128L311 178Z"/><path class="two" d="M379 152L450 222Q466 247 450 272L266 453Q248 464 230 453L204 428L295 338L204 247L249 204L338 292L373 257Q382 247 373 238L332 198Z"/></svg>CloudsForge</a>
-  <nav aria-label="Main"><a href="/#apps">Apps</a><a href="/#tools">Tools</a><a href="/#films">Films</a><a class="hire" href="/#build">Have it built</a></nav>
+  <nav aria-label="Main"><a href="/#apps">Apps</a><a href="/#proof">Work</a><a href="/#tools">Tools</a><a class="hire" href="/#contact">Have it built</a></nav>
 </header>
 <main>
-<section class="wall" id="top">
-  <div class="field" id="field"></div>
-  <div class="say" id="clear">
-    <h1>Stop doing it by hand.</h1>
-    <p>We build Windows apps that take the dull part of your job and finish it while you do something better.</p>
-    <div class="gets"><a class="get" data-get="firepad" href="https://firepad.cloudsforge.com/Firepad-windows.zip"><b>Download Firepad</b><span>Repeats your clicks</span></a><a class="get" data-get="slipfeed" href="https://github.com/darjanDivkovic/slipfeed-download/releases/latest/download/Slipfeed-windows.zip"><b>Download Slipfeed</b><span>Prints every new PDF</span></a></div>
-    <p class="tell" id="tell" role="status">Click any button. Just one.</p>
+<section class="hero" id="top" data-bar="transparent" data-show="0">
+  <div class="scenes" aria-hidden="true">
+    <div class="scene"><video class="loop" muted loop playsinline preload="none" poster="/films/scene-hero.webp" data-loop="/films/scene-hero.mp4" tabindex="-1" aria-hidden="true"></video></div>
+    <div class="scene paper"><div class="slot a"><img src="/pictures/papers/L1042.webp" alt=""></div><div class="slot b"><img src="/pictures/papers/S1042.webp" alt=""></div></div>
+    <div class="scene gold"><img src="/pictures/lockpick.webp" width="1280" height="720" alt=""></div>
+    <div class="scene orange"><svg viewBox="0 0 500 500"><path d="M357 130L272 48Q252 32 232 48L54 226Q34 250 48 272L179 403L223 359L130 266Q120 253 130 241L243 128Q252 119 262 128L311 178Z"/><path d="M379 152L450 222Q466 247 450 272L266 453Q248 464 230 453L204 428L295 338L204 247L249 204L338 292L373 257Q382 247 373 238L332 198Z"/></svg></div>
   </div>
+  <div class="chaps">
+    <div class="chap"><h1>Stop doing it by hand.</h1><p>Show Firepad the job once. It does the other two hundred.</p><div class="go"><a class="button" data-get="firepad" href="https://firepad.cloudsforge.com/Firepad-windows.zip">Download Firepad</a><button class="button quiet" data-film="firepad">Watch the film</button></div></div>
+    <div class="chap"><h2>Never press Print again.</h2><p>Save the file. Slipfeed has it coming out of the right printer.</p><div class="go"><a class="button" data-get="slipfeed" href="https://github.com/darjanDivkovic/slipfeed-download/releases/latest/download/Slipfeed-windows.zip">Download Slipfeed</a><button class="button quiet" data-film="slipfeed">Watch the film</button></div></div>
+    <div class="chap"><h2><span data-chests>47,896</span> chests. Opened.</h2><p>Golden Lockpick picks the locks in Gothic 1 Remake while you wait for the loot.</p><div class="go"><a class="button" href="https://www.gothic-golden-lockpick-tool.com">See Golden Lockpick</a></div></div>
+    <div class="chap"><h2>Your job. Your app.</h2><p>Tell us what you do over and over. We build the Windows app that ends it.</p><div class="go"><a class="button" href="#contact">Tell us the job</a></div></div>
+  </div>
+  <div class="strip" role="group" aria-label="Our work"><button data-chap="0" aria-pressed="true"><i></i><b>Firepad</b><span>Repeats your clicks</span></button><button data-chap="1" aria-pressed="false"><i></i><b>Slipfeed</b><span>Prints every new PDF</span></button><button data-chap="2" aria-pressed="false"><i></i><b>Golden Lockpick</b><span>Opens every chest</span></button><button data-chap="3" aria-pressed="false"><i></i><b>Yours</b><span>Tell us the job</span></button><button id="hold" aria-label="Stop the slides"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg></button></div>
 </section>
 
-<section class="wrap count" id="count">
-  <div class="ask-you">
-    <h2>What is it costing you?</h2>
-    <div class="pick" role="group" aria-label="What you do over and over"><button aria-pressed="true" data-kind="clicks">Clicking</button><button aria-pressed="false" data-kind="prints">Printing</button></div>
-    <label for="many"><span id="manyword">Clicks a day</span><output id="manyout" for="many">600</output></label><input type="range" id="many" min="50" max="3000" step="50" value="600">
-    <label for="each"><span id="eachword">Seconds for each one</span><output id="eachout" for="each">2</output></label><input type="range" id="each" min="1" max="10" step="1" value="2">
+<section class="choice" id="apps">
+  <h2>What are you sick of?</h2>
+  <div class="halves">
+    <div class="half click"><video class="loop" muted loop playsinline preload="none" poster="/films/scene-fire.webp" data-loop="/films/scene-fire.mp4" tabindex="-1" aria-hidden="true"></video><div><h3><a href="#firepad">Clicking</a></h3><p>Firepad does it for you.</p><a class="button" data-get="firepad" href="https://firepad.cloudsforge.com/Firepad-windows.zip">Download Firepad</a></div></div>
+    <div class="half print"><div class="slot a" aria-hidden="true"><img src="/pictures/papers/L1044.webp" loading="lazy" alt=""></div><div><h3><a href="#slipfeed">Printing</a></h3><p>Slipfeed does it for you.</p><a class="button" data-get="slipfeed" href="https://github.com/darjanDivkovic/slipfeed-download/releases/latest/download/Slipfeed-windows.zip">Download Slipfeed</a></div></div>
   </div>
-  <div class="bill"><p class="hours"><strong id="hours">77</strong> hours a year</p><p id="weeks">That is 1.9 working weeks of pressing the same button.</p>
-    <a class="button big-button" id="fix" data-get="firepad" href="https://firepad.cloudsforge.com/Firepad-windows.zip">Give it to Firepad</a><p class="how">Counted over 230 working days.</p></div>
+  <div class="else"><h3>Something else?</h3><p>Name it. We build the app that takes it off you.</p><a class="button" href="#contact">Tell us the job</a></div>
 </section>
 
-<div class="rooms" id="apps">
-<section class="room fire" id="firepad" data-bar="#3f45e8">
+<section class="edit" data-bar="#000"><video class="loop" muted loop playsinline preload="none" poster="/films/scene-edit.webp" data-loop="/films/scene-edit.mp4" tabindex="-1" aria-hidden="true"></video><div><h2>One click missed? Drag it. Done.</h2><p>Your clicks sit on a timeline, like a video. Cut them, slow them down, move them.</p></div></section>
+<section class="room fire" id="firepad" data-bar="#000">
   <div class="words">
-    <h2><span>Firepad</span> 200 invoices. You do five.</h2>
-    <p>Show it once. Firepad repeats every click, again and again, until the pile is gone.</p>
-    <ul class="does"><li>Works in a window behind yours, so your mouse stays yours. Most games need the real mouse.</li><li>One click landed wrong? Drag it to the right spot. No second take.</li><li>Move the window anywhere. The clicks follow it.</li></ul>
-    <div class="go"><a class="button" data-get="firepad" href="https://firepad.cloudsforge.com/Firepad-windows.zip">Download Firepad</a><a class="button quiet" href="https://firepad.cloudsforge.com">See everything it does</a></div>
-    <div class="try"><p id="fsay" role="status">Try it now. Press Record and approve the five invoices. Then let go of the mouse.</p><button class="button rec" id="record"><i></i><b>Record</b></button></div>
+    <h2>200 invoices. You do five.</h2>
+    <p>Try it right here. Press Record and approve the five invoices. Then let go of the mouse.</p>
+    <div class="go"><button class="button rec" id="record"><i></i><b>Record</b></button></div>
+    <p class="said" id="fsay" role="status">Nothing recorded yet.</p>
   </div>
-  <div class="stage"><div class="window" id="fwin"><img src="/pictures/firepad.webp" width="1600" height="1025" alt="Firepad with a recording on its timeline and the run settings on the right">
+  <div class="stage"><div class="window" id="fwin"><img src="/pictures/firepad.webp" width="1600" height="1025" loading="lazy" alt="Firepad with a recording on its timeline and the run settings on the right">
     <div class="sheet" id="sheet" aria-label="Example invoices"></div><canvas id="trail" aria-hidden="true"></canvas>
     <svg id="ghost" viewBox="-1 -1 16 24" aria-hidden="true"><path d="M0 0v19l4.6-4 3 6.600 3-1.400-2.900-6.400 5.700-.4z" fill="#17181c" stroke="#fff" stroke-width="1.400"/></svg></div></div>
 </section>
-<section class="room slip" id="slipfeed" data-bar="#0b6b4a">
-  <div class="stage"><div class="window"><img src="/pictures/slipfeed.webp" width="1770" height="1032" loading="lazy" alt="Slipfeed with a list of printed labels and packing slips, and the newest label shown large"></div><div class="tray" id="tray" aria-hidden="true"></div></div>
+<section class="count" id="count" data-bar="#000">
+  <p class="hours"><strong id="hours">77 hours</strong> a year, gone on clicking</p>
+  <div><label for="many"><span>Clicks a day</span><output id="manyout" for="many">600</output></label><input type="range" id="many" min="50" max="3000" step="50" value="600"><p class="how">Two seconds a click, 230 working days.</p></div>
+  <div class="go"><a class="button" data-get="firepad" href="https://firepad.cloudsforge.com/Firepad-windows.zip">Get them back</a><a class="button quiet" href="https://firepad.cloudsforge.com">All of Firepad</a></div>
+  <ul class="facts"><li><b>Keep your mouse</b>Firepad can click in the window behind yours while you work in another. Most games need the real mouse.</li><li><b>Move the window</b>The clicks follow it. They still land on the same spot.</li><li><b>Nobody watches</b>Your recordings and pictures stay on your PC. Firepad never sees your keyboard.</li></ul>
+</section>
+
+<section class="room slip" id="slipfeed" data-bar="#e4ecdd" data-on="#12281d">
   <div class="words">
-    <h2><span>Slipfeed</span> Never press Print again.</h2>
-    <p>Save the file. It’s already coming out of the right printer.</p>
-    <ul class="does"><li>One PDF with a label and a packing slip? Each page goes to its own printer.</li><li>Labels print at their real size, not shrunk in a corner.</li><li>Every new file prints once. Never twice.</li></ul>
-    <div class="go"><a class="button" data-get="slipfeed" href="https://github.com/darjanDivkovic/slipfeed-download/releases/latest/download/Slipfeed-windows.zip">Download Slipfeed</a><a class="button quiet" href="https://slipfeed.cloudsforge.com">See everything it does</a></div>
-    <div class="try"><p id="ssay" role="status">Try it now. Save a file and watch the bottom of the window.</p><div class="go"><button class="button rec" data-save="label">Save a label</button><button class="button rec" data-save="order">Save a whole order</button></div></div>
+    <h2>One PDF. Two printers. No clicks.</h2>
+    <p>The label goes to the label printer, the packing slip to the office printer. You only saved a file.</p>
+    <div class="go"><button class="button rec" data-save="order">Save an order</button><button class="button quiet" data-save="label">Save a label</button></div>
+    <p class="said" id="ssay" role="status">Press it and watch the bottom of the window.</p>
+    <div class="go take"><a class="button" data-get="slipfeed" href="https://github.com/darjanDivkovic/slipfeed-download/releases/latest/download/Slipfeed-windows.zip">Download Slipfeed</a><a class="button quiet" href="https://slipfeed.cloudsforge.com">See everything it does</a></div>
   </div>
+  <div class="stage"><div class="window"><img src="/pictures/slipfeed.webp" width="1770" height="1032" loading="lazy" alt="Slipfeed with a list of printed labels and packing slips, and the newest label shown large"></div><div class="tray" id="tray" aria-hidden="true"></div></div>
 </section>
-</div>
 
-<section class="proof" id="proof" data-bar="#100e0b"><div class="wrap">
-  <div><h2><strong id="chests">47,896</strong> chests opened by players, and counting</h2>
-    <p>Golden Lockpick is our tool for Gothic 1 Remake. It works the lock while you wait for the loot. <span id="pickers">1,461</span> registered players, 262 copies sold, rated 5.0 out of 5 from nine ratings.</p>
+<section class="proof" id="proof" data-bar="#0a0806">
+  <img src="/pictures/lockpick.webp" width="1280" height="720" loading="lazy" alt="Golden Lockpick, our tool for Gothic 1 Remake">
+  <div><h2><strong id="chests" data-chests>47,896</strong> locked chests opened with a tool we made</h2>
+    <dl><div><dt>registered players</dt><dd id="pickers">1,461</dd></div><div><dt>copies sold</dt><dd>262</dd></div><div><dt>out of 5, from nine ratings</dt><dd>5.0</dd></div></dl>
     <a class="button" href="https://www.gothic-golden-lockpick-tool.com">See Golden Lockpick</a></div>
-  <a class="cover" href="https://www.gothic-golden-lockpick-tool.com" tabindex="-1" aria-hidden="true"><img src="/pictures/lockpick.webp" width="1280" height="720" loading="lazy" alt=""></a>
-</div></section>
-
-<section class="wrap films" id="films">
-  <h2>Thirty seconds and you’ll get it</h2>
-  <div class="two">
-    <button class="film" data-film="firepad"><span class="pic"><img src="/films/firepad.webp" width="1600" height="900" loading="lazy" alt=""><video muted loop playsinline preload="none" data-src="/films/firepad-loop.mp4" tabindex="-1" aria-hidden="true"></video><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M17 12v24l20-12z"/></svg></span><b>Firepad</b><span>30 seconds, with voice and sound</span></button>
-    <button class="film" data-film="slipfeed"><span class="pic"><img src="/films/slipfeed.webp" width="1600" height="900" loading="lazy" alt=""><video muted loop playsinline preload="none" data-src="/films/slipfeed-loop.mp4" tabindex="-1" aria-hidden="true"></video><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M17 12v24l20-12z"/></svg></span><b>Slipfeed</b><span>29 seconds, with voice and sound</span></button>
-  </div>
-  <div class="reel">
-    <button class="film wide" data-film="tutorial"><span class="pic"><img src="/films/clip-tutorial.jpg" loading="lazy" alt=""><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M17 12v24l20-12z"/></svg></span><b>Your first recording</b><span>Firepad in one minute</span></button>
-    <button class="film tall" data-film="fix"><span class="pic"><img src="/films/clip-fix.jpg" loading="lazy" alt=""><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M17 12v24l20-12z"/></svg></span><b>Fix a wrong click</b><span>17 seconds</span></button>
-    <button class="film tall" data-film="approve"><span class="pic"><img src="/films/clip-approve.jpg" loading="lazy" alt=""><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M17 12v24l20-12z"/></svg></span><b>200 invoices</b><span>17 seconds</span></button>
-    <button class="film tall" data-film="background"><span class="pic"><img src="/films/clip-background.jpg" loading="lazy" alt=""><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M17 12v24l20-12z"/></svg></span><b>Keep your mouse</b><span>17 seconds</span></button>
-  </div>
 </section>
 
-<section class="tools" id="tools"><div class="wrap">
-  <h2>Got one file right now? Fix it here.</h2>
-  <p class="under">These run in your browser. Your file never leaves your PC.</p>
-  <div class="bench">
-    <a href="/tools/split-labels/"><svg viewBox="0 0 200 120" aria-hidden="true"><path class="p" d="M12 14h66v92H12z"/><path class="q" d="M22 26h30M22 36h46M22 46h40M22 56h46"/><path class="cut" d="M100 8v104"/><path class="p" d="M122 26h46v68h-46z"/><path class="bars" d="M130 72v14M135 72v14M139 72v14M145 72v14M149 72v14M155 72v14M160 72v14"/><path class="q" d="M130 38h30M130 48h22"/></svg><b>Split labels from packing slips</b><span>One PDF in. Labels and full pages out, as two files.</span></a>
-    <a href="/tools/label-4x6/"><svg viewBox="0 0 200 120" aria-hidden="true"><path class="p" d="M12 14h66v92H12z"/><path class="box" d="M19 20h34v24H19z"/><path class="cut" d="M60 34C86 26 96 36 112 48"/><path class="p" d="M118 10h66v100h-66z"/><path class="q" d="M128 26h46M128 38h34"/><path class="bars" d="M130 78v20M137 78v20M142 78v20M150 78v20M155 78v20M163 78v20M170 78v20"/></svg><b>Make any label 4 x 6</b><span>Cut the label out of a full page, at the size your label printer wants.</span></a>
-    <a href="https://firepad.cloudsforge.com/click-test/"><svg viewBox="0 0 200 120" aria-hidden="true"><circle class="p" cx="100" cy="60" r="46"/><circle class="q" cx="100" cy="60" r="28"/><path class="hand" d="M100 60v38l9-8 6 14 7-3-6-13h12z"/></svg><b>Test your clicks</b><span>How fast and how exact is your mouse, or your macro?</span></a>
-  </div>
-  <div class="trades"><h3>See it for your kind of work</h3><p><a href="/for/online-sellers/">Online sellers</a><a href="/for/bookkeepers/">Bookkeepers</a><a href="/for/warehouses/">Warehouses</a></p></div>
-</div></section>
-
-<section class="wrap build" id="build">
-  <div class="lead"><h2>Your job doesn’t have an app. Yet.</h2><p>Tell us what you do over and over. We build the Windows app that does it, for you or your whole company.</p></div>
-  <ol class="steps"><li><b>You show us the job</b><span>A few sentences or a screen recording. Whatever is quicker.</span></li><li><b>You agree the cost</b><span>Nothing starts until you say yes.</span></li><li><b>We draw it, you choose</b><span>Several versions to look at before anything is built.</span></li><li><b>You get a finished app</b><span>We use the finished file from start to end before it reaches you.</span></li></ol>
-  <h3 class="four">This is how Slipfeed started. Four drawings, two survived.</h3>
-  <ol class="drawings">
-    <li class="kept"><img src="/pictures/draw-1.webp" width="963" height="563" loading="lazy" alt="First drawing: one list of files with the chosen page beside it"><p>One list. <b>Built.</b></p></li>
-    <li><img src="/pictures/draw-2.webp" width="963" height="563" loading="lazy" alt="Second drawing: the two printers side by side"><p>Printers side by side.</p></li>
-    <li class="slim"><img src="/pictures/draw-3.webp" width="398" height="689" loading="lazy" alt="Third drawing: a small window"><p>A small window.</p></li>
-    <li class="kept"><img src="/pictures/draw-4.webp" width="963" height="563" loading="lazy" alt="Fourth drawing: one row of pages for each printer"><p>Rows of pages. <b>Built.</b></p></li>
+<section class="made" id="build">
+  <div class="lead"><h2>We draw it. You choose. We build it.</h2><p>This is Slipfeed, from the first drawing to its launch film. Yours goes the same way.</p></div>
+  <ol class="grow">
+    <li><img src="/pictures/draw-2.webp" width="963" height="563" loading="lazy" alt="An early drawing of Slipfeed: the two printers side by side"><b>Drawn four ways</b><span>Two of the four made it into the app.</span></li>
+    <li><img src="/pictures/slipfeed.webp" width="1770" height="1032" loading="lazy" alt="The finished Slipfeed window"><b>Built and used</b><span>We run the finished app from start to end before anyone gets it.</span></li>
+    <li><button data-film="slipfeed" aria-label="Watch the Slipfeed film"><img src="/films/slipfeed.webp" width="1600" height="900" loading="lazy" alt=""><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M17 12v24l20-12z"/></svg></button><b>Launched with its own film</b><span>Drawn, animated and voiced for this one app.</span></li>
   </ol>
+  <h3>What you can hold us to</h3>
+  <ul class="vows"><li><b>Nothing starts until you say yes.</b>You know the cost before we build anything.</li><li><b>You see it before it exists.</b>Several real drawings of your app. You pick one.</li><li><b>It runs on your PC.</b>Your files stay with you, not on our server.</li><li><b>A person answers.</b>Write to us and you talk to the people who build it.</li></ul>
 </section>
 
-<section class="next" id="contact" data-bar="#17181c"><div class="wrap">
-  <h2>What should we take off your hands?</h2>
+<section class="next" id="contact" data-bar="#ff6a1f" data-on="#17181c">
+  <h2>Your job next.</h2>
   <form id="job">
+    <label for="what-job" id="jobword">What do you do over and over?</label>
+    <div class="ask"><textarea id="what-job" rows="3" required placeholder="Every morning I copy 80 order numbers from the web shop into our stock program."></textarea><button class="button">Write the email</button></div>
     <fieldset><legend>I want</legend>
-      <label><input type="radio" name="what" value="An app for my job" checked><span>an app built for my job</span></label><label><input type="radio" name="what" value="Setting up an app for me"><span>Firepad or Slipfeed set up for me</span></label><label><input type="radio" name="what" value="Our whole team"><span>it on every PC in our office</span></label><label><input type="radio" name="what" value="Offering it to my clients"><span>to offer it to my own clients</span></label><label><input type="radio" name="what" value="A film for my app"><span>a film like yours for my app</span></label></fieldset>
-    <label class="line" for="what-job"><span id="jobword">What do you do over and over?</span><textarea id="what-job" rows="3" required placeholder="Every morning I copy 80 order numbers from the web shop into our stock program."></textarea></label>
-    <div class="go"><button class="button">Write the email</button><a class="button quiet" id="gmail" target="_blank" rel="noopener" href="https://mail.google.com/mail/?view=cm&amp;to=darren@cloudsforge.com">Open it in Gmail</a><button class="button quiet" type="button" id="copy">Copy the text</button></div>
-    <p id="jsay" role="status">It goes to <a href="mailto:darren@cloudsforge.com">darren@cloudsforge.com</a>. A person reads it and answers.</p>
+      <label><input type="radio" name="what" value="An app for my job" checked><span>an app for my job</span></label><label><input type="radio" name="what" value="Setting up an app for me"><span>Firepad or Slipfeed set up for me</span></label><label><input type="radio" name="what" value="Our whole team"><span>it on every PC in our office</span></label><label><input type="radio" name="what" value="Offering it to my clients"><span>to offer it to my clients</span></label><label><input type="radio" name="what" value="A film for my app"><span>a film like yours</span></label></fieldset>
+    <p id="jsay" role="status">It goes to <a href="mailto:darren@cloudsforge.com">darren@cloudsforge.com</a>. No email program? <a id="gmail" target="_blank" rel="noopener" href="https://mail.google.com/mail/?view=cm&amp;to=darren@cloudsforge.com">Open it in Gmail</a> or <button type="button" id="copy">copy the text</button>.</p>
   </form>
-</div></section>
+</section>
 
-<section class="soon" id="soon"><div class="wrap">
-  <div><h2>Next out: find a screenshot by the words in it.</h2><p>After that, folders that sort themselves. Leave your email and you’ll hear the day they’re ready.</p></div>
+<section class="tools" id="tools">
+  <h2>Only one file? Fix it here.</h2>
+  <div class="bench"><a href="/tools/split-labels/"><b>Split labels from packing slips</b><span>One PDF in, two files out. It never leaves your PC.</span></a><a href="/tools/label-4x6/"><b>Make any label 4 x 6</b><span>Cut it out of a full page at the size your printer wants.</span></a><a href="https://firepad.cloudsforge.com/click-test/"><b>Test your clicks</b><span>How fast and how exact is your mouse, or your macro?</span></a></div>
+  <p class="trades">Made for <a href="/for/online-sellers/">online sellers</a> <a href="/for/bookkeepers/">bookkeepers</a> <a href="/for/warehouses/">warehouses</a></p>
+</section>
+
+<section class="soon" id="soon">
+  <div><h2>Next out: find a screenshot by the words in it.</h2><p>Leave your email and you’ll hear the day it’s ready.</p></div>
   <form action="https://gumroad.com/follow_from_embed_form" method="post" target="_blank"><input type="hidden" name="seller_id" value="6209283243598"><label for="mail">Your email</label><div><input id="mail" type="email" name="email" required autocomplete="email" placeholder="you@example.com"><button class="button">Tell me</button></div><p>Gumroad keeps the list and sends you one email to confirm. Leave whenever you like.</p></form>
-</div></section>
-
+</section>
 </main>
-<footer class="wrap"><nav aria-label="Footer"><a href="https://firepad.cloudsforge.com">Firepad</a><a href="https://slipfeed.cloudsforge.com">Slipfeed</a><a href="https://www.gothic-golden-lockpick-tool.com">Golden Lockpick</a><a href="https://firepad.cloudsforge.com/blog/">Clicking guides</a><a href="https://slipfeed.cloudsforge.com/blog/">Printing guides</a><a href="https://www.youtube.com/channel/UCS8x7CycBx_nd81Uy_EQbFA">YouTube</a><a href="/privacy/">Privacy</a></nav><a href="mailto:darren@cloudsforge.com">darren@cloudsforge.com</a></footer>
+<footer><p>CloudsForge makes Windows apps that do the boring part for you.</p><nav aria-label="Footer"><a href="https://firepad.cloudsforge.com">Firepad</a><a href="https://slipfeed.cloudsforge.com">Slipfeed</a><a href="https://www.gothic-golden-lockpick-tool.com">Golden Lockpick</a><a href="https://firepad.cloudsforge.com/blog/">Clicking guides</a><a href="https://slipfeed.cloudsforge.com/blog/">Printing guides</a><a href="https://www.youtube.com/channel/UCS8x7CycBx_nd81Uy_EQbFA">YouTube</a><a href="/privacy/">Privacy</a></nav><a href="mailto:darren@cloudsforge.com">darren@cloudsforge.com</a></footer>
 <dialog id="got" aria-labelledby="gottitle"><button class="shut" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button><h2 id="gottitle"></h2><p id="gotlead"></p><ol id="gotsteps"></ol><div class="go"><a class="button" id="gotmain" href="#"></a><button class="button quiet" id="gotshare" hidden>Send it to my PC</button></div></dialog>
 <dialog id="player" aria-label="Film"><div class="frame"><video controls playsinline></video></div><button class="shut" aria-label="Close the film"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button><a class="button" href="#"></a></dialog>
 <script src="/files/site.js" defer></script><script defer src="/_vercel/insights/script.js"></script>
