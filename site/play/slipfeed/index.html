@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Slipfeed</title>
+<link rel="stylesheet" href="kit.css">
+<link rel="stylesheet" href="look.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="bar" class="drag">
+  <input type="checkbox" role="switch" id="on" aria-label="Print new files"><div id="says"></div>
+  <div id="view" role="group" aria-label="Show files as"><button data-view="list">List</button><button data-view="pages">Pages</button></div>
+  <div id="top"><button class="theme"></button><button class="plan" hidden></button></div>
+</header>
+
+<section id="first" hidden><div><h1>Choose a printer</h1><p>Every PDF or picture you put in its folder prints by itself, once, without a print window.</p><div id="choices"></div></div></section>
+
+<main id="files" hidden>
+  <nav id="side" aria-label="Files and printers"><div id="filters"></div><div class="heading"><h2>Printers</h2><button id="more" class="icon" title="Add a printer" aria-label="Add a printer"></button></div><div id="printers"></div>
+    <label id="login"><input type="checkbox" id="atLogin">Start with Windows</label></nav>
+  <section id="list" aria-label="Files"></section>
+  <section id="file" aria-label="Chosen file"></section>
+</main>
+<main id="lanes" hidden></main>
+
+<div id="over" hidden><p>Let go to print</p></div>
+<script src="web.js"></script><script src="icons.js"></script>
+<script src="kit.js"></script>
+<script src="app.js"></script><script src="after.js"></script>
+</body>
+</html>

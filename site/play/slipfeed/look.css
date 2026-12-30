@@ -1,0 +1,21 @@
+/* Slipfeed's own look, for the app and the website. Green is what you can press or have chosen, orange did not print, everything else is quiet. */
+@font-face{font-family:"Public Sans";src:url(fonts/public-sans.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{
+  --window:#f1f5ee;--bg:#f1f5ee;--well:#e2e9df;--glass:#fff;--card:#fff;--fill:#e9eee6;--fill2:#e2e9df;--fill3:#d6dfd3;
+  --line:#d9e0d6;--text:#18201b;--muted:#5b665f;--accent:#0b6b4a;--hot:#095a3e;--track:#aab3ad;--menu:#fff;--select:#a63c07;--wrong:#a63c07;
+  --mark:#d8ecdf;--warn:#fcf0e7;--ok:#1f9d68;--on:#fff;
+  --edge:inset 0 0 0 1px var(--line);--float:0 0 0 1px rgba(20,35,27,.1),0 10px 30px rgba(15,30,22,.16);--drop:0 0 1px 1px rgba(15,30,22,.13),0 6px 18px rgba(15,30,22,.1);--thin:0 0 1px 1px rgba(15,30,22,.15);--reveal:down;
+}
+:root[data-theme=dark]{
+  --window:#16211b;--bg:#16211b;--well:#141815;--glass:#1f2a24;--card:#1f2a24;--fill:#252c28;--fill2:#2c352f;--fill3:#39443d;
+  --line:#353e38;--text:#edf2ee;--muted:#a3afa7;--accent:#7fd3ac;--hot:#97dfbf;--track:#56615a;--menu:#28302b;--select:#ffaf7e;--wrong:#ffaf7e;
+  --mark:#27402f;--warn:#38291f;--ok:#4fd39a;--on:#12201a;
+  --float:0 0 0 1px rgba(230,245,237,.14),0 12px 34px rgba(0,0,0,.4);--drop:0 6px 18px rgba(0,0,0,.3);--thin:none;
+}
+body{font-family:"Public Sans","Segoe UI",sans-serif;letter-spacing:0}
+h1,h2,h3{font-weight:700;letter-spacing:-.005em}
+button,.button,.update:not([hidden]){border-radius:6px}
+/* light and dark: a half filled disc, nothing more */
+.theme{width:32px;height:32px;background:none;box-shadow:none;border-radius:6px;overflow:visible}.theme i,.theme .orb{display:none}
+.theme::before,[data-theme=dark] .theme::before{content:"";inset:9px;opacity:.8;border-radius:50%;border:1.5px solid var(--text);background:linear-gradient(90deg,var(--text) 50%,transparent 50%);transition:transform .35s}
+[data-theme=dark] .theme::before{transform:rotate(180deg)}.theme:hover{background:var(--fill2)}
