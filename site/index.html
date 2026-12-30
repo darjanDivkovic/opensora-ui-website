@@ -22,6 +22,7 @@
   <img class="float" data-at="label" src="/pictures/made/g-label.webp" alt="" draggable="false">
   <img class="float" data-at="pick" src="/pictures/made/g-pick.webp" alt="" draggable="false" loading="lazy">
   <img class="float" data-at="logo" src="/pictures/made/g-logo.webp" alt="" draggable="false" loading="lazy">
+  <canvas id="glass" aria-hidden="true"></canvas>
   <div id="things">
     <a class="thing" href="https://firepad.cloudsforge.com" style="--x:-57;--y:0;--z:-60;--w:34"><img src="/pictures/made/firepad.webp" alt="" loading="lazy" draggable="false"><b>Firepad</b><span>Do it once. It repeats your clicks.</span></a>
     <a class="thing" href="https://slipfeed.cloudsforge.com" style="--x:-19;--y:-2;--z:0;--w:34"><img src="/pictures/made/slipfeed.webp" alt="" loading="lazy" draggable="false"><b>Slipfeed</b><span>Save a PDF. It’s already printing.</span></a>
@@ -33,7 +34,7 @@
 <header id="bar"><a class="home" href="/"><svg viewBox="0 0 500 500" aria-hidden="true"><path class="one" d="M357 130L272 48Q252 32 232 48L54 226Q34 250 48 272L179 403L223 359L130 266Q120 253 130 241L243 128Q252 119 262 128L311 178Z"/><path class="two" d="M379 152L450 222Q466 247 450 272L266 453Q248 464 230 453L204 428L295 338L204 247L249 204L338 292L373 257Q382 247 373 238L332 198Z"/></svg>CloudsForge</a><nav aria-label="Main"><a href="#firepad">Firepad</a><a href="#slipfeed">Slipfeed</a><a href="#all">Our work</a><a href="#trust">Questions</a><a class="hire" href="#contact">Have it built</a></nav></header>
 <nav id="dots" aria-label="Scenes"></nav>
 <main>
-<section id="top" style="height:150vh"><div class="hold hero"><h1>Stop doing it by hand.</h1><p>Firepad clicks for you. Slipfeed prints for you. And when your job needs an app of its own, we build it.</p><div class="go"><a class="b" data-get="firepad" href="https://firepad.cloudsforge.com/Firepad-windows.zip">Download Firepad</a><a class="l" href="#try-firepad">Use it right here</a></div></div></section>
+<section id="top" style="height:150vh"><div class="hold hero"><h1>We turn boring work into apps.</h1><p>CloudsForge is a small studio. You tell us what you do over and over. We draw it, build it, and it runs on your own Windows PC.</p><div class="go"><a class="b" href="#contact">Tell us the job</a><a class="l" href="#firepad">See what we made</a></div><div class="made"><a href="#firepad">Firepad <span>clicks for you</span></a><a href="#slipfeed">Slipfeed <span>prints for you</span></a><a href="#lockpick">Golden Lockpick <span>opens every chest</span></a></div></div></section>
 
 <section id="firepad" class="beats" style="height:340vh"><div class="hold">
 <div class="beat"><h2>Do it once.</h2><p>Press Record and do your job. Firepad remembers every move and every click.</p></div>
@@ -57,10 +58,10 @@
 
 <section id="all" style="height:260vh"><div class="hold"><h2>Everything we’ve made.</h2><p><span class="wide">Drag to look around. Open anything.</span><span class="slim">Tap one to open it.</span></p></div></section>
 
-<section id="trust" class="cloud"><div class="in">
-  <div class="lead"><h2>We draw it. You choose. Then we build it.</h2><p>This is Slipfeed on its first day and on its last. Pull the line across. Your app goes the same way.</p></div>
-  <figure class="wipe" style="--at:46%"><img src="/pictures/play-slipfeed.webp" alt="The finished Slipfeed"><div><img src="/pictures/draw-2.webp" alt="An early drawing of Slipfeed"></div><input type="range" min="0" max="100" value="46" aria-label="From the first drawing to the finished app"><i></i></figure>
-  <ul class="four"><li><img src="/pictures/draw-1.webp" alt="Slipfeed, first idea" loading="lazy"></li><li><img src="/pictures/draw-2.webp" alt="Slipfeed, second idea" loading="lazy"></li><li><img src="/pictures/draw-3.webp" alt="Slipfeed, third idea" loading="lazy"></li><li><img src="/pictures/draw-4.webp" alt="Slipfeed, fourth idea" loading="lazy"></li></ul><p class="under">Four ideas were drawn for Slipfeed. Two of them made it into the app.</p>
+<section id="trust" class="cloud"><div id="plan"><div class="sky"></div><div class="stage"><div class="world"></div></div>
+<div class="t"><h2>We draw it. You choose. Then we build it.</h2><div class="say"><p class="on">Four real drawings of Slipfeed. You point at the one you’d open every morning.</p><p>Every button gets its place and its size before a single line of code.</p><p>Each part is built on its own, and fits the others to the pixel.</p><p>Same lines, now a working app. Yours goes the same way.</p></div></div>
+<div class="planbar"><button class="play-it" aria-label="Play"></button><div class="track"><i></i><i></i><u></u><b style="left:0">You choose</b><b style="left:34%">Drawn</b><b style="left:66%">Built</b><b style="left:100%">Working</b><input type="range" min="0" max="1000" value="0" aria-label="From the first drawing to the working app"></div></div></div>
+<div class="in">
   <h2 class="h3">Then we film it</h2>
   <div class="films"><button data-film="firepad"><span class="pic"><img src="/films/firepad.webp" alt="" loading="lazy"></span><b>Firepad, the film</b>Drawn and animated here, for our own app.</button><button data-film="slipfeed"><span class="pic"><img src="/films/slipfeed.webp" alt="" loading="lazy"></span><b>Slipfeed, the film</b>From the saved file to the printed label.</button></div>
   <h2 class="h3">What you can hold us to</h2>
