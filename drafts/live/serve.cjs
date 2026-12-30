@@ -1,0 +1,3 @@
+// node serve.cjs : shows the moving parts at http://127.0.0.1:4604/
+const http = require('http'), fs = require('fs'), path = require('path'), T = { '.html': 'text/html', '.js': 'text/javascript', '.json': 'application/json', '.webp': 'image/webp', '.woff2': 'font/woff2' };
+http.createServer((q, r) => { let f = path.join(__dirname, decodeURI(new URL(q.url, 'http://x').pathname)); if (f.endsWith(path.sep)) f += 'index.html'; if (!f.startsWith(__dirname) || !fs.existsSync(f) || fs.statSync(f).isDirectory()) { r.statusCode = 404; return r.end(); } r.writeHead(200, { 'content-type': T[path.extname(f)] || 'text/plain', 'cache-control': 'no-store' }); fs.createReadStream(f).pipe(r); }).listen(4604, '127.0.0.1');
