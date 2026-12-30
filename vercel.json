@@ -1,0 +1,70 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "",
+  "buildCommand": "",
+  "outputDirectory": "site",
+  "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/terms-and-conditions",
+      "destination": "/retired/terms/",
+      "permanent": true
+    },
+    {
+      "source": "/terms-and-conditions/",
+      "destination": "/retired/terms/",
+      "permanent": true
+    },
+    {
+      "source": "/refund",
+      "destination": "/retired/refund/",
+      "permanent": true
+    },
+    {
+      "source": "/refund/",
+      "destination": "/retired/refund/",
+      "permanent": true
+    },
+    {
+      "source": "/pricing",
+      "destination": "/retired/",
+      "permanent": true
+    },
+    {
+      "source": "/pricing/",
+      "destination": "/retired/",
+      "permanent": true
+    },
+    {
+      "source": "/intro",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/intro/",
+      "destination": "/",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/films/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400"
+        }
+      ]
+    },
+    {
+      "source": "/files/mona-sans.woff2",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CloudsForge: small Windows apps that take one job off your hands</title>
+<meta name="description" content="CloudsForge is a studio for small Windows apps. Firepad repeats your mouse clicks. Slipfeed prints every new PDF in a folder. Try both right on the page.">
+<link rel="canonical" href="https://www.cloudsforge.com/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="CloudsForge"><meta property="og:title" content="Small Windows apps that take one job off your hands"><meta property="og:description" content="A studio for small Windows apps. Try Firepad and Slipfeed right on the page."><meta property="og:url" content="https://www.cloudsforge.com/"><meta property="og:image" content="https://www.cloudsforge.com/pictures/share.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/icon.svg" type="image/svg+xml"><link rel="preload" href="/files/mona-sans.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/files/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"CloudsForge","url":"https://www.cloudsforge.com/","logo":"https://www.cloudsforge.com/pictures/logo.png","email":"darren@cloudsforge.com","sameAs":["https://www.youtube.com/channel/UCS8x7CycBx_nd81Uy_EQbFA"]}</script>
+</head>
+<body>
+<a class="skip" href="#apps">Skip to the apps</a>
+<header id="bar">
+  <a class="home" href="/"><svg viewBox="0 0 500 500" aria-hidden="true"><path class="one" d="M357 130L272 48Q252 32 232 48L54 226Q34 250 48 272L179 403L223 359L130 266Q120 253 130 241L243 128Q252 119 262 128L311 178Z"/><path class="two" d="M379 152L450 222Q466 247 450 272L266 453Q248 464 230 453L204 428L295 338L204 247L249 204L338 292L373 257Q382 247 373 238L332 198Z"/></svg>CloudsForge</a>
+  <nav aria-label="Main"><a href="#apps">Apps</a><a href="#films">Films</a><a href="#studio">Studio</a><a href="#contact">Contact</a></nav>
+</header>
+<main>
+<section class="wrap hero">
+  <h1>We make small Windows apps that take one job off your hands.</h1>
+  <p>Each one does a single thing, runs on your own PC and tells you plainly what it can’t do.</p>
+</section>
+
+<div class="rooms" id="apps">
+<section class="room fire" id="firepad" data-bar="#3f45e8">
+  <div class="words">
+    <h2><span>Firepad</span> Click it once. It clicks it again.</h2>
+    <p>Record your mouse, fix a wrong click on the timeline, and run it in one window while you work in another.</p>
+    <div class="go"><a class="button" href="https://firepad.cloudsforge.com">See Firepad</a><button class="button quiet" data-film="firepad">Watch the film</button></div>
+    <div class="try"><p id="fsay" role="status">Try it here. Press Record and approve the five invoices. It does the next ten.</p><button class="button rec" id="record"><i></i><b>Record</b></button></div>
+  </div>
+  <div class="stage"><div class="window" id="fwin"><img src="/pictures/firepad.webp" width="1600" height="1025" alt="Firepad with a recording on its timeline and the run settings on the right">
+    <div class="sheet" id="sheet" aria-label="Example invoices"></div><canvas id="trail" aria-hidden="true"></canvas>
+    <svg id="ghost" viewBox="-1 -1 16 24" aria-hidden="true"><path d="M0 0v19l4.6-4 3 6.600 3-1.400-2.900-6.400 5.700-.4z" fill="#17181c" stroke="#fff" stroke-width="1.400"/></svg></div></div>
+</section>
+<section class="room slip" id="slipfeed" data-bar="#0b6b4a">
+  <div class="stage"><div class="window"><img src="/pictures/slipfeed.webp" width="1770" height="1032" loading="lazy" alt="Slipfeed with a list of printed labels and packing slips, and the newest label shown large"></div><div class="tray" id="tray" aria-hidden="true"></div></div>
+  <div class="words">
+    <h2><span>Slipfeed</span> Save a PDF. It’s already printing.</h2>
+    <p>Watches a folder and prints what’s new. Labels and full pages each go to the right printer.</p>
+    <div class="go"><a class="button" href="https://slipfeed.cloudsforge.com">See Slipfeed</a><button class="button quiet" data-film="slipfeed">Watch the film</button></div>
+    <div class="try"><p id="ssay" role="status">Try it here. Save a file and see what comes out.</p><div class="go"><button class="button rec" data-save="label">Save a label</button><button class="button rec" data-save="order">Save a whole order</button></div></div>
+  </div>
+</section>
+</div>
+
+<section class="wrap films" id="films">
+  <h2>Every app gets its own film</h2>
+  <div class="two">
+    <button class="film" data-film="firepad"><span class="pic"><img src="/films/firepad.webp" width="1600" height="900" loading="lazy" alt=""><video muted loop playsinline preload="none" data-src="/films/firepad-loop.mp4" tabindex="-1" aria-hidden="true"></video><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M17 12v24l20-12z"/></svg></span><b>Firepad</b><span>30 seconds, with voice and sound</span></button>
+    <button class="film" data-film="slipfeed"><span class="pic"><img src="/films/slipfeed.webp" width="1600" height="900" loading="lazy" alt=""><video muted loop playsinline preload="none" data-src="/films/slipfeed-loop.mp4" tabindex="-1" aria-hidden="true"></video><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M17 12v24l20-12z"/></svg></span><b>Slipfeed</b><span>29 seconds, with voice and sound</span></button>
+  </div>
+  <div class="reel">
+    <button class="film wide" data-film="tutorial"><span class="pic"><img src="/films/clip-tutorial.jpg" loading="lazy" alt=""><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M17 12v24l20-12z"/></svg></span><b>Your first recording</b><span>Firepad in one minute</span></button>
+    <button class="film tall" data-film="fix"><span class="pic"><img src="/films/clip-fix.jpg" loading="lazy" alt=""><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M17 12v24l20-12z"/></svg></span><b>Fix a wrong click</b><span>17 seconds</span></button>
+    <button class="film tall" data-film="approve"><span class="pic"><img src="/films/clip-approve.jpg" loading="lazy" alt=""><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M17 12v24l20-12z"/></svg></span><b>200 invoices</b><span>17 seconds</span></button>
+    <button class="film tall" data-film="background"><span class="pic"><img src="/films/clip-background.jpg" loading="lazy" alt=""><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M17 12v24l20-12z"/></svg></span><b>Keep your mouse</b><span>17 seconds</span></button>
+  </div>
+</section>
+
+<section class="wrap studio" id="studio">
+  <div class="lead"><h2>We drew Slipfeed four times before we built it</h2><p>The list came from the first drawing and the view of every page from the fourth. The other two stayed drawings.</p></div>
+  <ol class="drawings">
+    <li class="kept"><img src="/pictures/draw-1.webp" width="963" height="563" loading="lazy" alt="First drawing: one list of files with the chosen page beside it"><p>One list. <b>Built.</b></p></li>
+    <li><img src="/pictures/draw-2.webp" width="963" height="563" loading="lazy" alt="Second drawing: the two printers side by side"><p>Printers side by side.</p></li>
+    <li class="slim"><img src="/pictures/draw-3.webp" width="398" height="689" loading="lazy" alt="Third drawing: a small window"><p>A small window.</p></li>
+    <li class="kept"><img src="/pictures/draw-4.webp" width="963" height="563" loading="lazy" alt="Fourth drawing: one row of pages for each printer"><p>Rows of pages. <b>Built.</b></p></li>
+  </ol>
+  <div class="rules">
+    <div><h3>Your files stay with you</h3><p>Recordings and documents are kept on your PC. We don’t get a copy.</p></div>
+    <div><h3>The limits are on the page</h3><p>Every app lists what it can’t do before you download it.</p></div>
+    <div><h3>We test the file you get</h3><p>The finished download is opened and used from start to end before it goes online.</p></div>
+  </div>
+</section>
+
+<section class="next" id="contact" data-bar="#17181c"><div class="wrap">
+  <h2>On the bench now</h2>
+  <p class="big">Find a screenshot by the words in it.</p>
+  <p class="big">Folders that sort themselves.</p>
+  <p class="big yours">Your job?</p>
+  <div class="ask"><p>Tell us what you do over and over. If a small app can take it, we may build it next.</p><a class="button" href="mailto:darren@cloudsforge.com?subject=A%20job%20for%20CloudsForge">Write to darren@cloudsforge.com</a></div>
+</div></section>
+
+<section class="old"><div class="wrap"><img src="/pictures/retired.webp" width="1000" height="581" loading="lazy" alt="The old CloudsForge app with its list of graphics cards to rent"><div><h2>CloudsForge, the app, is retired</h2><p>Our first product ran open-source video models on rented graphics cards. We no longer sell or update it. If you own it, you can still download it and write to us.</p><a href="/retired/">Read about it</a></div></div></section>
+</main>
+<footer class="wrap"><nav aria-label="Footer"><a href="https://firepad.cloudsforge.com">Firepad</a><a href="https://slipfeed.cloudsforge.com">Slipfeed</a><a href="https://www.youtube.com/channel/UCS8x7CycBx_nd81Uy_EQbFA">YouTube</a><a href="/privacy/">Privacy</a></nav><a href="mailto:darren@cloudsforge.com">darren@cloudsforge.com</a></footer>
+<dialog id="player" aria-label="Film"><div class="frame"><video controls playsinline></video></div><button class="shut" aria-label="Close the film"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button><a class="button" href="#"></a></dialog>
+<script src="/files/site.js" defer></script><script defer src="/_vercel/insights/script.js"></script>
+</body></html>
