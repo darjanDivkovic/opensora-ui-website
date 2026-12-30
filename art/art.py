@@ -111,6 +111,33 @@ if name=='yours': # a tray with our apps in it, and one empty place
         if kh: k=slab([(math.sin(a/32*2*math.pi)*.27,.17+math.cos(a/32*2*math.pi)*.27) for a in range(32)],1,0,'k1',m,0); k.location=(spots[i][0],spots[i][1],-.02); k2=slab([(-.1,.05),(-.22,-.5),(.22,-.5),(.1,.05)],1,.03,'k2',m,0); k2.location=k.location; cut(t,k); cut(t,k2)
     light((3,7,4),(1,0,0),6,350,'#ffffff',sy=1.2)
     light((-6,4.5,4.6),(0,0,0),1.4,900,'#ffd2a8'); light((5,4,7),(0,0,0),6,230,'#cdbcff'); camera((1.6,-4.9,8.8),(1.15,-.05,-.1),45,(2.6,0,0),4.5,-9)
+def disc(r,n=128): return [(math.cos(a/n*2*math.pi)*r,math.sin(a/n*2*math.pi)*r) for a in range(n)]
+def fade(n,a,b,c,ax=0): # a backdrop that runs from one colour to another across the picture
+    g=mat(n,b,.6); T=g.node_tree; tc=T.nodes.new('ShaderNodeTexCoord'); sx=T.nodes.new('ShaderNodeSeparateXYZ'); r=T.nodes.new('ShaderNodeValToRGB'); T.links.new(tc.outputs['Window'],sx.inputs[0]); T.links.new(sx.outputs[ax],r.inputs[0]); T.links.new(r.outputs[0],T.nodes['Principled BSDF'].inputs['Base Color']); e=r.color_ramp.elements; e[0].color=lin(a); e[1].color=lin(c); q=e.new(.5); q.color=lin(b); return g
+def sheet(w,h,n,img=None,r=.09): # a piece of thick paper with a picture on it
+    o=slab(rect(w,h),.05,r,n,mat(n,'#ffffff',.5,img=img),.012,10); u=o.data.uv_layers.new()
+    for l in o.data.loops: v=o.data.vertices[l.vertex_index].co; u.data[l.index].uv=(v.x/w+.5,v.y/h+.5)
+    return o
+def turn(o,loc,rot): o.location=loc; o.rotation_euler=[math.radians(a) for a in rot]; return o
+
+if name in('press-0','press-1'): # the button on the page, up and pressed down
+    down=name=='press-1'; world('#3b3fe0',.35); plane(60,(0,0,-1),(0,0,0),fade('bg','#0f4dff','#2418dc','#7a16dc'))
+    well=slab(disc(2.12),.62,0,'well',mat('ring','#8fb0ff',.06,trans=1,ior=1.36,coat=1),.2,8); well.location=(2.35,0,-1); hole=slab(disc(1.66),2,0,'hole',mat('h','#1a10a0',.4),0); hole.location=(2.35,0,-.8); cut(well,hole)
+    cap=slab(disc(1.58),1.15,0,'cap',mat('cap','#ffffff',.2,coat=1),.26,10); z=-1.02 if down else -.62; cap.location=(2.35,0,z)
+    c=slab([(x*.82-.5,y*.82+.72) for x,y in CUR],.12,.09,'c',mat('ink','#2a1fe0',.22,coat=1),.045,10); c.location=(2.35,0,z+1.12)
+    light((-4,5,7),(2,0,0),3,1050); light((8,-1,4),(2,0,0),2,420,'#ff9df2'); light((-2,-6,3),(2,0,0),3,240,'#7cc8ff'); light((3,7,2.5),(2,0,0),7,350,sy=.7); camera((.3,-6.4,9.4),(.35,.05,-.2),50,(2.3,-.6,.4),7)
+
+if name=='split': # one sheet comes apart into its labels
+    world('#ffe2cf',.4); plane(60,(0,0,-1.2),(0,0,0),fade('bg','#ff8a52','#ff6a4d','#e8447a'))
+    for i,(x,y,z,a,b,c) in enumerate([(-1.2,1.5,-.5,-6,8,5),(1.2,1.62,.3,-9,-8,-5),(-1.12,-1.62,.45,8,9,-4),(1.32,-1.55,-.3,7,-10,7)]): turn(sheet(1.86,2.78,f's{i}','label.png'),(x,y,z),(a,b,c))
+    light((-5,5.5,6),(0,0,0),2.2,820,'#fff1de'); light((6,1,5),(0,0,0),4,260,'#ffc4e0'); light((0,-6,4),(0,-1,0),4,120); camera((1.2,-3.4,12.4),(.05,-.05,-.1),43,(1,0,.3),5,-9)
+
+if name=='upright': # a label lying sideways on a big page, and the same one stood up straight
+    world('#d5e8ff',.4); plane(60,(0,0,-1.2),(0,0,0),fade('bg','#19b3c9','#0f8fd0','#2a5fe0'))
+    turn(sheet(4.3,5.9,'a4'),(-1.0,-.35,-1.05),(0,0,13)); p=turn(sheet(2.6,3.86,'flat','label.png'),(-1.26,.8,-.98),(0,0,103)); T=p.data.materials[0].node_tree; m=T.nodes.new('ShaderNodeMixRGB'); m.inputs[0].default_value=.8; m.inputs[2].default_value=(.8,.85,.9,1); i=next(n for n in T.nodes if n.type=='TEX_IMAGE'); T.links.new(i.outputs[0],m.inputs[1]); T.links.new(m.outputs[0],T.nodes['Principled BSDF'].inputs['Base Color'])
+    turn(sheet(2.6,3.86,'up','label.png'),(1.75,-.1,1.0),(-8,-14,-5))
+    light((-5,5.5,6),(0,0,0),2.2,820,'#fff4e6'); light((6,1,5),(0,0,0),4,260,'#bfe4ff'); light((0,-6,4),(0,-1,0),4,120); camera((1.0,-3.2,12.2),(.1,-.15,-.1),43,(1.7,0,1),5,-4)
+
 if name[:2]=='g-': # loose pieces that float in the real sky of the page: see-through where the glass is
     S.render.film_transparent=True; S.cycles.film_transparent_glass=True; S.cycles.film_transparent_roughness=.3; S.render.image_settings.color_mode='RGBA'; S.render.resolution_y=width; S.view_settings.exposure=.55
     w=bpy.data.worlds.new('w'); S.world=w; w.use_nodes=True; T=w.node_tree; tc=T.nodes.new('ShaderNodeTexCoord'); sx=T.nodes.new('ShaderNodeSeparateXYZ'); r=T.nodes.new('ShaderNodeValToRGB'); mp=T.nodes.new('ShaderNodeMapRange'); mp.inputs[1].default_value=-1; T.links.new(tc.outputs['Generated'],sx.inputs[0]); T.links.new(sx.outputs[1],mp.inputs[0]); T.links.new(mp.outputs[0],r.inputs[0]); T.links.new(r.outputs[0],T.nodes['Background'].inputs[0]); e=r.color_ramp.elements; e[0].color=lin('#8d7fd6'); e[1].color=lin('#3f74e6'); q=e.new(.45); q.color=lin('#ffc6ae'); q=e.new(.56); q.color=lin('#f3f0ff'); T.nodes['Background'].inputs[1].default_value=.75
