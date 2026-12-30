@@ -8,32 +8,32 @@
   "redirects": [
     {
       "source": "/terms-and-conditions",
-      "destination": "/retired/terms/",
+      "destination": "/desktop-app/terms/",
       "permanent": true
     },
     {
       "source": "/terms-and-conditions/",
-      "destination": "/retired/terms/",
+      "destination": "/desktop-app/terms/",
       "permanent": true
     },
     {
       "source": "/refund",
-      "destination": "/retired/refund/",
+      "destination": "/desktop-app/refund/",
       "permanent": true
     },
     {
       "source": "/refund/",
-      "destination": "/retired/refund/",
+      "destination": "/desktop-app/refund/",
       "permanent": true
     },
     {
       "source": "/pricing",
-      "destination": "/retired/",
+      "destination": "/",
       "permanent": true
     },
     {
       "source": "/pricing/",
-      "destination": "/retired/",
+      "destination": "/",
       "permanent": true
     },
     {
@@ -44,6 +44,21 @@
     {
       "source": "/intro/",
       "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/retired",
+      "destination": "/desktop-app/",
+      "permanent": true
+    },
+    {
+      "source": "/retired/",
+      "destination": "/desktop-app/",
+      "permanent": true
+    },
+    {
+      "source": "/retired/:p*",
+      "destination": "/desktop-app/:p*",
       "permanent": true
     }
   ],
